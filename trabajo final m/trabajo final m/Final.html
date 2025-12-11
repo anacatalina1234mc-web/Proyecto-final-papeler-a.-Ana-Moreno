@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papelería ANA MORENO</title>
+    <style>
+    
+:root {
+    --color-principal: #FF5733; 
+    --color-secundario: #33FFB5; 
+    --color-fondo: #f4f4f9;
+    --color-texto: #333;
+    --sombra-card: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+}
+
+
+header {
+    background: linear-gradient(90deg, var(--color-principal), var(--color-principal) 50%, var(--color-secundario));
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.logo h1 {
+    font-size: 1.8em;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    transform: translateY(-2px); 
+}
+.hero {
+    background: url('Pap.jpg') center/cover no-repeat; 
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); 
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+}
+
+.hero h2 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.hero button {
+    background-color: var(--color-secundario);
+    color: var(--color-texto);
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    cursor: pointer;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.hero button:hover {
+    background-color: #00e699;
+    transform: scale(1.05); 
+}
+.destacados {
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.destacados h3 {
+    font-size: 2em;
+    margin-bottom: 30px;
+    color: var(--color-principal);
+}
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.producto-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: var(--sombra-card);
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.producto-card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.producto-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.producto-card h4 {
+    color: var(--color-principal);
+    margin-bottom: 10px;
+}
+
+.btn-ver {
+    display: inline-block;
+    background-color: var(--color-principal);
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-ver:hover {
+    background-color: #cc4527;
+}
+footer {
+    background-color: var(--color-texto);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        margin-top: 10px;
+        flex-direction: column;
+    }
+
+    .nav-links li {
+        margin: 5px 0;
+    }
+
+    .hero h2 {
+        font-size: 2.2em;
+    }
+
+    .productos-grid {
+        grid-template-columns: 1fr;
+    }
+}
+@keyframes color-shift {
+    0% { color: var(--color-principal); }
+    50% { color: var(--color-secundario); }
+    100% { color: var(--color-principal); }
+}
+
+.logo h1 {
+    animation: color-shift 4s infinite alternate;
+}
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Papelería ANA MORENO</h1>
+        </div>
+        <nav id="main-nav">
+            <ul class="nav-links">
+                <li><a href="inicio.html" class="active">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="Perfil.html">Perfil</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>¡Da vida a tus ideas con color!</h2>
+                <p>Tu lugar ideal para material de oficina, arte y escolar. Descubre nuestra colección única.</p>
+                <button onclick="saludar()">Ver Ofertas del Día</button>
+            </div>
+        </section>
+
+        <section class="destacados">
+            <h3>Nuestros Favoritos</h3>
+            <div class="productos-grid">
+                <div class="producto-card">
+                    <img src="lapices.jpg" alt="Set de Lápices de Colores">
+                    <h4>Set de Lápices de Colores</h4>
+                    <p>Colores vibrantes para tus mejores dibujos. Marca crayola</p>
+                    <a href="productos.html" class="btn-ver">Ver Más</a>
+                </div>
+                <div class="producto-card">
+                    <img src="R.jpg" alt="Cuaderno">
+                    <h4>Cuaderno</h4>
+                    <p>Ideal para notas.</p>
+                    <a href="productos.html" class="btn-ver">Ver Más</a>
+                </div>
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Papelería ANA MORENO. ¡Tu inspiración comienza aquí!</p>
+    </footer>
+
+    <script src="(¡Hola! Gracias por visitar Papelería ANA MORENO. Revisa la sección de Productos para ver las ofertas.;)"></script>
+</body>
+</html>
+

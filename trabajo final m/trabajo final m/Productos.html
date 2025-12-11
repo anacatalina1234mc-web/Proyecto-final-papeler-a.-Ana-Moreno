@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos de Papelería</title>
+    <style>
+        
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9; 
+    color: #333;
+}
+
+.header {
+    background-color: #FF5733; 
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.5em;
+}
+
+.product-container {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 25px; 
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.product-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    width: 300px; 
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.product-title {
+    font-size: 1.5em;
+    color: #FF5733;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.product-description {
+    font-size: 0.9em;
+    color: #666;
+    height: 40px;
+    overflow: hidden; 
+    margin-bottom: 15px;
+}
+
+.product-price {
+    font-size: 1.8em;
+    color: #dc3545; 
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+
+.add-to-cart {
+    background-color: #28a745; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 100%; 
+}
+
+.add-to-cart:hover {
+    background-color: #218838;
+}
+    </style>
+    <link rel="stylesheet" href="styles.css"> </head>
+<body>
+
+    <header class="header">
+        <h1>Papelería ANA MORENO</h1>
+        <p>Encuentra todo para tus proyectos escolares y de oficina.</p>
+    </header>
+     <nav id="main-nav">
+            <ul class="nav-links">
+                <li><a href="inicio.html" class="active">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="Perfil.html">Perfil</a></li>
+            </ul>
+        </nav>
+
+    <div class="product-container">
+        <div class="product-card">
+            <img src="L.jpeg" alt="Cuadernos de colores" class="product-image">
+            <h2 class="product-title">Cuadernos Profesionales</h2>
+            <p class="product-description">Paquete de 5 cuadernos de raya, pasta dura y 100 hojas.</p>
+            <p class="product-price">$65.00 MXN</p>
+            <button class="add-to-cart">Agregar al Carrito</button>
+        </div>
+
+        <div class="product-card">
+            <img src="B.jpeg" alt="Set de bolígrafos" class="product-image">
+            <h2 class="product-title">Set de Bolígrafos Gel</h2>
+            <p class="product-description">12 bolígrafos de tinta de gel en colores vibrantes, punta fina.</p>
+            <p class="product-price">$49.90 MXN</p>
+            <button class="add-to-cart">Agregar al Carrito</button>
+        </div>
+
+        <div class="product-card">
+            <img src="P.jpeg" alt="Caja de lápices de color" class="product-image">
+            <h2 class="product-title">Lápices de Colores Premium</h2>
+            <p class="product-description">Caja metálica con 24 lápices de colores con mina suave.</p>
+            <p class="product-price">$120.50 MXN</p>
+            <button class="add-to-cart">Agregar al Carrito</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

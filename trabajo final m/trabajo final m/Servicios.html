@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios de Papelería - Papelería ANA MORENO</title>
+    <style>
+       
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white; 
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #FF5733; 
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0 0 5px;
+    font-size: 2.5em;
+}
+
+header p {
+    margin: 0;
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+.servicios-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.servicios-container h2 {
+    text-align: center;
+    color: #FF5733;
+    margin-bottom: 30px;
+    font-size: 2em;
+    border-bottom: 2px solid #FF5733;
+    display: inline-block;
+    padding-bottom: 5px;
+    width: 100%;
+}
+
+
+.servicios-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px; 
+    justify-content: center;
+}
+
+.servicio-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    flex: 1 1 300px; 
+    min-height: 350px; 
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.servicio-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.servicio-card .icono {
+    font-size: 3em;
+    text-align: center;
+    margin-bottom: 15px;
+    color: #FF5733;
+}
+
+.servicio-card h3 {
+    color: #FF5733;
+    border-bottom: 2px solid #FF5733;
+    padding-bottom: 10px;
+    margin-top: 0;
+    font-size: 1.4em;
+}
+
+.servicio-card ul {
+    list-style-type: '👉';
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.servicio-card ul li {
+    padding-left: 10px;
+    margin-bottom: 5px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #FF5733;
+    color: white;
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    .servicios-container {
+        flex-direction: column; 
+    }
+
+    .servicio-card {
+        margin-bottom: 20px;
+    }
+}
+    </style>
+    <link rel="stylesheet" href="papeleria_estilos.css">
+    </head>
+<body>
+
+    <header>
+        <h1>Papelería ANA MORENO</h1>
+        <p>Tu centro de soluciones para oficina, escuela y hogar.</p>
+    </header>
+    <nav id="main-nav">
+            <ul class="nav-links">
+                <li><a href="Final.html" class="active">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="Perfil.html">Perfil</a></li>
+            </ul>
+        </nav>
+
+    <main class="servicios-container">
+        <h2>Nuestros Servicios</h2>
+
+        <section class="servicio-card">
+            <div class="icono">🖨</div>
+            <h3>Impresiones y Copias</h3>
+            <p>Impresiones a color y blanco y negro, en diversos tamaños (carta, oficio, doble carta) y materiales. Servicio rápido y de alta calidad.</p>
+            <ul>
+                <li>Copias a gran volumen</li>
+                <li>Impresión desde USB o correo</li>
+                <li>Escaneo de documentos</li>
+            </ul>
+        </section>
+
+        <section class="servicio-card">
+            <div class="icono">✂</div>
+            <h3>Material Escolar y de Oficina</h3>
+            <p>El surtido más completo para todas tus necesidades: desde un simple lápiz hasta equipos de oficina.</p>
+            <ul>
+                <li>Útiles escolares básicos</li>
+                <li>Archivado y organización</li>
+                <li>Papelería especializada</li>
+            </ul>
+        </section>
+
+        <section class="servicio-card">
+            <div class="icono">🎁</div>
+            <h3>Encuadernación y Laminado</h3>
+            <p>Protege y da una presentación profesional a tus documentos, trabajos y proyectos.</p>
+            <ul>
+                <li>Encuadernación de arillo plástico</li>
+                <li>Laminado en caliente (micas)</li>
+                <li>Corte de papel profesional</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Papelería ANA MORENO. ¡Siempre listos para ayudarte!</p>
+    </footer>
+
+</body>
+</html>
